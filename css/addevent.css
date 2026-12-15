@@ -1,0 +1,337 @@
+/* =================================
+   QUE PLAN - ADD EVENT PAGE
+================================= */
+
+.form-evento-container {
+    max-width: 750px;
+    margin: 50px auto;
+    padding: 40px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.form-evento-container h1 {
+    margin-bottom: 10px;
+    color: #222;
+    font-size: 2rem;
+}
+
+.form-evento-container > p {
+    margin-bottom: 30px;
+    color: #777;
+}
+
+#formEvento {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#formEvento label {
+    margin-top: 10px;
+    color: #333;
+    font-weight: 600;
+}
+
+#formEvento input,
+#formEvento select,
+#formEvento textarea {
+    width: 100%;
+    padding: 13px 15px;
+    background: #fafafa;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+#formEvento input:focus,
+#formEvento select:focus,
+#formEvento textarea:focus {
+    outline: none;
+    border-color: #c49a45;
+    box-shadow: 0 0 0 3px rgba(196, 154, 69, 0.15);
+}
+
+#formEvento textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+#formEvento button {
+    margin-top: 25px;
+    padding: 15px;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* Date and time inputs */
+
+#formEvento input[type="date"],
+#formEvento input[type="time"] {
+    cursor: pointer;
+}
+
+#formEvento input[type="date"]::-webkit-calendar-picker-indicator,
+#formEvento input[type="time"]::-webkit-calendar-picker-indicator {
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+}
+
+/* Submission confirmation popup */
+
+.popup-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.65);
+}
+
+.popup-content {
+    width: 100%;
+    max-width: 450px;
+    padding: 35px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.popup-content h2 {
+    margin-bottom: 15px;
+}
+
+.popup-content h3 {
+    margin-top: 25px;
+}
+
+.popup-content button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    cursor: pointer;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+    .form-evento-container {
+        margin: 20px 15px;
+        padding: 25px 20px;
+    }
+
+    .form-evento-container h1 {
+        font-size: 1.6rem;
+    }
+}
+
+
+/* TAG SYSTEM */
+
+.tag-section {
+    position: relative;
+    margin-bottom: 22px;
+}
+
+    .tag-section small {
+        display: block;
+        margin-top: 7px;
+        color: #888;
+        font-size: 12px;
+    }
+
+    .tag-section input {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+        .tag-section input:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+.tag-selected {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 8px 0;
+}
+
+.tag-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 12px;
+    border-radius: 20px;
+    background: #e8dfc9;
+    color: #333;
+    font-size: 13px;
+}
+
+    .tag-chip button {
+        border: none;
+        background: transparent;
+        color: #555;
+        cursor: pointer;
+        font-size: 18px;
+        padding: 0;
+    }
+
+.tag-suggestions {
+    position: absolute;
+    z-index: 100;
+    top: 100%;
+    left: 0;
+    right: 0;
+    margin-top: 4px;
+    padding: 8px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    max-height: 220px;
+    overflow-y: auto;
+}
+
+    .tag-suggestions[hidden] {
+        display: none !important;
+    }
+
+.tag-suggestion {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background: transparent;
+    text-align: left;
+    cursor: pointer;
+    border-radius: 5px;
+    color: #333;
+    font-family: inherit;
+}
+
+    .tag-suggestion:hover {
+        background: #f2eee5;
+    }
+
+.tag-create {
+    color: #94752f;
+    font-weight: 600;
+    border-top: 1px solid #eee;
+    margin-top: 5px;
+}
+
+.tag-empty {
+    padding: 8px;
+    color: #888;
+    font-size: 13px;
+}
+
+
+/* =================================
+   IMAGE UPLOAD PREVIEW
+================================= */
+#imagePreviewContainer {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+#imagePreviewContainer[hidden] { display: none !important; }
+#imagePreview {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    max-height: 300px;
+    object-fit: contain;
+    background: #f5f5f5;
+    border: 1px solid #e4e4e4;
+    border-radius: 12px;
+}
+.remove-image-button {
+    margin: 0 !important;
+    padding: 8px 14px !important;
+    border-radius: 20px;
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+/* =================================
+   LOCATION MAP PICKER
+================================= */
+.map-help {
+    color: #777;
+    font-size: 0.9rem;
+    margin: 0 0 8px;
+}
+.map-search-row {
+    display: flex;
+    gap: 8px;
+    align-items: stretch;
+}
+.map-search-row input {
+    flex: 1;
+    min-width: 0;
+}
+.map-control-button {
+    margin: 0 !important;
+    padding: 11px 16px !important;
+    border: 0;
+    border-radius: 8px;
+    background: #e9dfc8;
+    color: #333;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+.map-control-button:hover { background: #ddcba5; }
+.map-control-button:disabled { opacity: 0.6; cursor: wait; }
+#eventLocationMap {
+    width: 100%;
+    height: 340px;
+    margin-top: 10px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    overflow: hidden;
+    z-index: 1;
+}
+.map-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    margin-top: 10px;
+}
+#mapLocationStatus {
+    color: #777;
+    font-size: 0.82rem;
+    overflow-wrap: anywhere;
+}
+.coordinates-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+.coordinates-row > div {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+.coordinates-row input[readonly] {
+    color: #666;
+    background: #f0f0f0;
+}
+@media (max-width: 600px) {
+    #eventLocationMap { height: 280px; }
+    .map-search-row { flex-direction: column; }
+    .map-control-button { width: 100%; }
+    .coordinates-row { grid-template-columns: 1fr; }
+}

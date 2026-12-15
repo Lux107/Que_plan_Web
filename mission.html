@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestra Misión | Que Plan</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+
+   <style>
+        .mission-hero {
+           
+            background: linear-gradient(135deg, rgba(18, 43, 31, 0.94), rgba(38, 34, 26, 0.92)),
+                        url('https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1600&q=80') center/cover;
+            color: white;
+            text-align: center;
+            padding: 100px 25px;
+        }
+
+            .mission-hero .badge {
+                display: inline-block;
+                background: rgba(177, 138, 61, 0.2);
+                border: 1px solid #b18a3d;
+                color: #e5c171;
+                padding: 6px 16px;
+                border-radius: 50px;
+                font-size: 0.8rem;
+                font-weight: 700;
+                letter-spacing: 1px;
+                text-transform: uppercase;
+                margin-bottom: 18px;
+            }
+
+            .mission-hero h1 {
+                font-size: 3.1rem;
+                font-weight: 800;
+                margin-bottom: 18px;
+                letter-spacing: -0.5px;
+            }
+
+            .mission-hero p {
+                max-width: 660px;
+                margin: auto;
+                line-height: 1.7;
+                color: #e2e8f0;
+                font-size: 1.12rem;
+            }
+
+        .mission-content {
+            max-width: 1100px;
+            margin: 80px auto;
+            padding: 0 25px;
+        }
+
+       
+        .mission-split {
+            display: grid;
+            grid-template-columns: 1fr 1.4fr;
+            gap: 40px;
+            align-items: center;
+            margin-bottom: 80px;
+            padding-bottom: 60px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+            .mission-split-title span {
+                color: #166534;
+                font-weight: 700;
+                font-size: 0.85rem;
+                text-transform: uppercase;
+                letter-spacing: 1.2px;
+                display: block;
+                margin-bottom: 10px;
+            }
+
+            .mission-split-title h2 {
+                color: #1f2937;
+                font-size: 2.2rem;
+                font-weight: 800;
+                line-height: 1.2;
+                margin: 0;
+            }
+
+            .mission-split-text p {
+                color: #4b5563;
+                font-size: 1.05rem;
+                line-height: 1.8;
+                margin: 0;
+            }
+
+        
+        .mission-cards {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin-bottom: 80px;
+        }
+
+        .mission-card {
+            background: #ffffff;
+            padding: 36px;
+            border-radius: 16px;
+            border: 1px solid #e5e7eb;
+            position: relative;
+            transition: all 0.25s ease;
+        }
+
+        .mission-card:hover {
+            border-color: #b18a3d;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+            transform: translateY(-4px);
+        }
+
+            .mission-card .step-number {
+                font-size: 0.85rem;
+                font-weight: 800;
+                color: #b18a3d;
+                background: #fbf8f1;
+                padding: 5px 12px;
+                border-radius: 6px;
+                display: inline-block;
+                margin-bottom: 16px;
+            }
+
+            .mission-card h3 {
+                margin: 0 0 12px 0;
+                color: #111827;
+                font-size: 1.3rem;
+                font-weight: 700;
+            }
+
+            .mission-card p {
+                color: #4b5563;
+                line-height: 1.7;
+                font-size: 0.96rem;
+                margin: 0;
+            }
+
+        
+        .mission-cta {
+            background: #14452f;
+            color: white;
+            border-radius: 20px;
+            padding: 50px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px;
+        }
+
+            .mission-cta h3 {
+                font-size: 1.7rem;
+                margin: 0 0 8px 0;
+                font-weight: 700;
+            }
+
+            .mission-cta p {
+                color: #d1fae5;
+                margin: 0;
+                font-size: 1rem;
+            }
+
+            .mission-cta-buttons {
+                display: flex;
+                gap: 15px;
+                flex-shrink: 0;
+            }
+
+            .btn-cta-primary {
+                background: #d4af37;
+                color: #1a1a1a;
+                padding: 14px 26px;
+                border-radius: 10px;
+                text-decoration: none;
+                font-weight: 700;
+                font-size: 0.95rem;
+            }
+
+            .btn-cta-secondary {
+                background: rgba(255, 255, 255, 0.12);
+                color: white;
+                padding: 14px 26px;
+                border-radius: 10px;
+                text-decoration: none;
+                font-weight: 600;
+                font-size: 0.95rem;
+                border: 1px solid rgba(255, 255, 255, 0.25);
+            }
+
+        .mission-footer {
+            background: #1c1c1c;
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+            .mission-footer p {
+                color: #9ca3af;
+                margin-top: 8px;
+            }
+
+        @media (max-width: 768px) {
+            .mission-split,
+            .mission-cards {
+                grid-template-columns: 1fr;
+            }
+            .mission-cta {
+                flex-direction: column;
+                text-align: center;
+            }
+            .mission-hero h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar Institucional -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <!-- Replace with the same logo image used on your other pages -->
+                <img class="logo-img" alt="Que Plan"
+                <img class="logo-img" alt="Somo's Que Plan" src="data:image/png;base64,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">
+                <div class="logo-texto">
+                    <h1>Cultura y Turismo</h1>
+                    <small>Agenda Oficial de Eventos</small>
+                </div>
+            </div>
+
+            <nav>
+                <a href="index.html">Eventos</a>
+                <a href="mapa.html">Mapa</a>
+                <a href="mission.html">Our Mission</a>
+                <a href="buscador.html">Buscador</a>
+                <a href="account.html">Mis Eventos</a>
+                <a href="addevent.html" class="btn-gold">+ Publicar Evento</a>
+            </nav>
+        </div>
+    </header>
+
+   <!-- Hero -->
+    <section class="mission-hero">
+        <span class="badge">Santa Cruz de la Sierra</span>
+        <h1>¿Qué es Qué Plan?</h1>
+        <p>
+            La guía digital donde encuentras los mejores eventos culturales, artísticos y recreativos de nuestra ciudad en un solo lugar.
+        </p>
+    </section>
+
+    <!-- Mission -->
+    <main class="mission-content">
+
+        <!-- Bloque Misión en 2 columnas -->
+        <section class="mission-split">
+            <div class="mission-split-title">
+                <span>Nuestro Propósito</span>
+                <h2>Ordenamos la agenda cultural de la ciudad.</h2>
+            </div>
+            <div class="mission-split-text">
+                <p>
+                    En Santa Cruz pasan cosas increíbles todos los días, pero enterarse suele ser difícil porque la información está regada por todos lados. Qué Plan nace para reunir esa oferta en un solo sitio confiable y fácil de revisar, conectando a las personas con experiencias reales y dando a los artistas y espacios locales una vitrina para llegar a más gente.
+                </p>
+            </div>
+        </section>
+
+        <!-- Cuadrícula 2x2 -->
+        <section class="mission-cards">
+
+            <article class="mission-card">
+                <span class="step-number">01 / CULTURA</span>
+                <h3>Arte y movimiento local</h3>
+                <p>
+                    Acercamos el arte, las tradiciones y el movimiento cultural cruceño a toda la gente, dando espacio tanto a los grandes escenarios como a los centros culturales y colectivos independientes.
+                </p>
+            </article>
+
+            <article class="mission-card">
+                <span class="step-number">02 / CONFIANZA</span>
+                <h3>Información verificada</h3>
+                <p>
+                    Revisamos cada publicación antes de subirla para asegurarnos de que los horarios, lugares y precios sean reales y claros, evitando que pierdas tiempo con datos falsos o desactualizados.
+                </p>
+            </article>
+
+            <article class="mission-card">
+                <span class="step-number">03 / SOSTENIBILIDAD</span>
+                <h3>Menos papel, más impacto</h3>
+                <p>
+                    Apostamos por la difusión digital para dejar atrás el exceso de afiches y volantes impresos que terminan en la calle, además de dar visibilidad a actividades ambientales y de reciclaje en la ciudad.
+                </p>
+            </article>
+
+            <article class="mission-card">
+                <span class="step-number">04 / COMUNIDAD</span>
+                <h3>Impulso al talento emergente</h3>
+                <p>
+                    Apoyamos el talento local abriendo las puertas en igualdad de condiciones para que emprendimientos, artistas emergentes y organizadores independientes puedan difundir sus eventos sin barreras.
+                </p>
+            </article>
+
+        </section>
+
+        <!-- Banner de cierre conectado con tus páginas -->
+        <section class="mission-cta">
+            <div>
+                <h3>¿Tienes un evento o buscas qué hacer hoy?</h3>
+                <p>Explora la cartelera actualizada o publica tu actividad de forma gratuita.</p>
+            </div>
+            <div class="mission-cta-buttons">
+                <a href="buscador.html" class="btn-cta-primary">Explorar Eventos</a>
+                <a href="addevent.html" class="btn-cta-secondary">+ Publicar Evento</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="mission-footer">
+        <h2>Descubre. Conecta. Vive Santa Cruz.</h2>
+        <p>Que Plan — Agenda Cultural y Turística</p>
+    </footer>
+
+</body>
+</html>

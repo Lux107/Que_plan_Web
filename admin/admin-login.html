@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | Que Plan</title>
+
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/admin-login.css">
+</head>
+
+<body>
+
+    <main class="admin-login-container">
+
+        <div class="admin-login-card">
+
+            <h1>Que Plan</h1>
+            <p>Panel de administración</p>
+
+            <form id="adminLoginForm">
+
+                <label for="usuario">Usuario</label>
+                <input type="text"
+                       id="usuario"
+                       required
+                       autocomplete="username">
+
+                <label for="contrasena">Contraseña</label>
+                <input type="password"
+                       id="contrasena"
+                       required
+                       autocomplete="current-password">
+
+                <p id="loginError"></p>
+
+                <button type="submit" class="btn-gold">
+                    Iniciar sesión
+                </button>
+
+            </form>
+
+        </div>
+
+    </main>
+
+    <script src="admin-login.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | Queerer Plan</title>
+
+    <link rel="stylesheet" href="../css/common.css">
+    <link rel="stylesheet" href="css/admin-dashboard.css">
+</head>
+
+<body>
+
+    <header class="admin-header">
+        <h1>Que Plan</h1>
+
+        <nav class="admin-navigation">
+            <button id="btnEventos" class="active" type="button">
+                Eventos
+            </button>
+
+            <button id="btnComentarios" type="button">
+                Comentarios
+            </button>
+        </nav>
+    </header>
+
+    <main class="admin-container">
+
+        <section id="eventosAdmin">
+            <h2>Pending proposals</h2>
+            <p>Review the events submitted by users.</p>
+
+            <section id="proposalsContainer">
+                <p>Loading proposals...</p>
+            </section>
+        </section>
+
+        <section id="comentariosAdmin" hidden>
+            <h2>Comment reports</h2>
+            <p>Review comments reported by users.</p>
+
+            <section id="reportsCommentsContainer">
+                <p>Loading comment reports...</p>
+            </section>
+        </section>
+
+    </main>
+
+    <script src="admin-dashboard.js"></script>
+
+</body>
+</html>

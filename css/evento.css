@@ -1,0 +1,936 @@
+
+.event-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    gap: 15px;
+}
+
+.back-button,
+.event-actions button {
+    text-decoration: none;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.event-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.share-button,
+#btnCompartir {
+    background: #eeeeee;
+}
+
+#btnGuardarImagen {
+    background: #34495e;
+    color: white;
+}
+
+#eventoContenido {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+#eventoDetalle {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.event-image-container {
+    width: 100%;
+    height: 420px;
+    background: #eeeeee;
+}
+
+    .event-image-container img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+.event-information {
+    padding: 30px;
+}
+
+#eventoTitulo {
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.event-meta {
+    display: grid;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+    .event-meta p {
+        margin: 0;
+    }
+
+.event-description,
+.event-map {
+    margin-top: 35px;
+}
+
+    .event-description p {
+        line-height: 1.7;
+    }
+
+    .event-map iframe {
+        margin: 15px 0;
+        border-radius: 12px;
+    }
+
+#btnGoogleMaps {
+    display: inline-block;
+    margin-top: 10px;
+    color: #3498db;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.card-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 15px 0;
+}
+
+.event-tag {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.general-tag {
+    background: #eeeeee;
+    color: #444444;
+}
+
+/* ========================================
+   QUE PLAN - EVENT POSTER
+======================================== */
+
+.poster-evento {
+    display: block;
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    width: 800px;
+    background: #ffffff;
+    color: #222222;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+    /* Poster image */
+
+.poster-image-container {
+    position: relative;
+    width: 100%;
+    height: 420px;
+    overflow: hidden;
+}
+
+    .poster-image-container img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+/* Poster content */
+
+.poster-content {
+    padding: 35px 45px 40px;
+}
+
+/* Category */
+
+#posterCategoria {
+    display: inline-block;
+    padding: 9px 18px;
+    border-radius: 6px;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Title */
+
+.poster-content h1 {
+    font-size: 42px;
+    line-height: 1.15;
+    margin: 20px 0;
+    font-weight: 800;
+}
+
+/* Event information */
+
+#posterFecha,
+#posterHora,
+#posterLugar,
+#posterEntrada {
+    font-size: 17px;
+    font-weight: 600;
+    margin: 12px 0;
+}
+
+/* Description */
+
+#posterDescripcion {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-top: 25px;
+}
+
+/* Tags */
+
+#posterEtiquetas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 25px;
+}
+
+    #posterEtiquetas span {
+        background: #eeeeee;
+        color: #333333;
+        padding: 8px 14px;
+        border-radius: 20px;
+        font-size: 13px;
+        font-weight: 600;
+    }
+
+/* Branding */
+
+.poster-content::after {
+    content: "QUE PLAN  •  SANTA CRUZ, BOLIVIA";
+    display: block;
+    margin-top: 35px;
+    padding-top: 18px;
+    border-top: 2px solid #eeeeee;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #777777;
+}
+
+/* ========================================
+   FINISHED EVENT POSTER
+======================================== */
+
+.poster-evento.poster-finalizado {
+    background: #333333;
+    color: #ffffff;
+}
+
+   
+
+.poster-finalizado .poster-content {
+    background: #333333;
+    color: #ffffff;
+}
+
+    .poster-finalizado .poster-content h1,
+    .poster-finalizado .poster-content p {
+        color: #ffffff;
+    }
+
+.poster-finalizado #posterFecha,
+.poster-finalizado #posterHora,
+.poster-finalizado #posterLugar,
+.poster-finalizado #posterEntrada,
+.poster-finalizado #posterDescripcion {
+    color: #eeeeee;
+}
+
+.poster-finalizado #posterEtiquetas span {
+    background: #555555;
+    color: #ffffff;
+}
+
+.poster-finalizado .poster-content::after {
+    border-color: #555555;
+    color: #bbbbbb;
+}
+
+/* Finished badge */
+
+.poster-estado {
+    display: inline-block;
+    background: #d93025;
+    color: #ffffff;
+    padding: 10px 16px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+
+
+
+
+
+
+
+
+@media (max-width: 600px) {
+    .event-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .event-actions {
+        width: 100%;
+    }
+
+        .event-actions button {
+            flex: 1;
+        }
+
+    .event-image-container {
+        height: 250px;
+    }
+
+    #eventoTitulo {
+        font-size: 27px;
+    }
+
+    .event-information {
+        padding: 20px;
+    }
+}
+.event-map iframe {
+    width: 100%;
+    height: 450px;
+    border: 0;
+    border-radius: 12px;
+    display: block;
+}
+
+.back-button {
+    display: inline-block;
+    text-decoration: none;
+    font-weight: 700;
+    transition: background 0.2s;
+}
+
+    .back-button:hover {
+        background: #c49d25;
+    }
+
+#eventoCategoria {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 800;
+    border-radius: 8px;
+    color: white;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.whatsapp-button {
+    background-color: #25D366;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+    .whatsapp-button:hover {
+        background-color: #1ebe5d;
+    }
+
+
+/* Past event image */
+.evento-finalizado #eventoImagen {
+    filter: brightness(60%) grayscale(35%);
+}
+
+/* Past event badge */
+#eventoImagen {
+    /* Keep your existing image styles */
+}
+
+.estado-evento {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #d93025;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    z-index: 5;
+}
+
+/* Past event details */
+.evento-finalizado {
+    background-color: #e2e2e2;
+}
+
+/* FINALIZED EVENT - DARK THEME */
+
+#eventoDetalle.evento-finalizado {
+    background: #333333;
+    color: #ffffff;
+}
+
+/* Event image */
+.evento-finalizado .event-image-container img {
+    filter: brightness(60%) grayscale(40%);
+}
+
+/* Event title */
+.evento-finalizado #eventoTitulo {
+    color: #ffffff;
+}
+
+/* Event information */
+.evento-finalizado .event-meta p {
+    color: #eeeeee;
+}
+
+/* Description and map sections */
+.evento-finalizado .event-description,
+.evento-finalizado .event-map {
+    color: #ffffff;
+}
+
+    .evento-finalizado .event-description p {
+        color: #eeeeee;
+    }
+
+/* Page background */
+body:has(#eventoDetalle.evento-finalizado) {
+    background: #222222;
+}
+
+/* Share buttons */
+.evento-finalizado .share-button,
+.evento-finalizado #btnCompartir {
+    background: #555555;
+    color: #ffffff;
+}
+
+
+/* FINISHED EVENT IMAGE */
+
+.poster-evento.poster-finalizado .poster-image-container {
+    position: relative;
+}
+
+    .poster-evento.poster-finalizado .poster-image-container img {
+        filter: grayscale(100%) brightness(25%) !important;
+    }
+.event-image-container {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    isolation: isolate;
+}
+
+.estado-evento {
+    position: absolute !important;
+    top: 20px;
+    left: 20px;
+    display: block !important;
+    background-color: #d93025 !important;
+    color: #ffffff !important;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 800;
+    z-index: 9999;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+
+/* ========================================
+   EVENT LIKES
+======================================== */
+
+.event-like-section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.like-button {
+    background: #fff;
+    color: #444;
+    border: 2px solid #ddd;
+    border-radius: 25px;
+    padding: 10px 22px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+    .like-button:hover {
+        border-color: #e74c3c;
+        color: #e74c3c;
+        transform: translateY(-2px);
+    }
+
+    .like-button.liked {
+        background: #e74c3c;
+        border-color: #e74c3c;
+        color: white;
+    }
+
+    .like-button:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+        transform: none;
+    }
+
+#likeCount {
+    color: #666;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#likeMessage {
+    width: 100%;
+    color: #e74c3c;
+    font-size: 13px;
+    margin: 0;
+}
+
+
+/* ========================================
+   QUE PLAN - EVENT COMMENTS
+======================================== */
+
+.event-comments {
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 1px solid #44444b;
+}
+
+    .event-comments h2 {
+        font-size: 26px;
+        margin-bottom: 22px;
+        color: #000000 !important;
+        font-weight: 700;
+    }
+
+/* ========================================
+   LOGIN PROMPT
+======================================== */
+
+.comentario-login {
+    padding: 22px;
+    background: #2b2b30;
+    border: 1px solid #414149;
+    border-radius: 14px;
+    margin-bottom: 25px;
+}
+
+    .comentario-login p {
+        margin: 0 0 12px;
+        color: #e2e2e8;
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+.comentario-login-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: #e0bd58 !important;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+    .comentario-login-link:hover {
+        color: #f5d77e !important;
+        text-decoration: underline;
+    }
+
+/* ========================================
+   COMMENT FORM
+======================================== */
+
+#formComentario {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+#nuevoComentario {
+    width: 100%;
+    min-height: 100px;
+    padding: 15px;
+    border: 1px solid #dedede;
+    border-radius: 12px;
+    background: #ffffff;
+    color: #333333;
+    resize: vertical;
+    font-family: inherit;
+    font-size: 15px;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+    #nuevoComentario:focus {
+        outline: none;
+        border-color: #c49d25;
+        box-shadow: 0 0 0 3px rgba(196, 157, 37, 0.15);
+    }
+
+/* ========================================
+   COMMENT LIST
+======================================== */
+
+#listaComentarios {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.comentario {
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid #e8e8e8;
+    border-radius: 14px;
+    color: #333333;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+    .comentario:hover {
+        border-color: #d4d4d4;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    }
+
+/* ========================================
+   COMMENT HEADER
+======================================== */
+
+.comentario-cabecera {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.comentario-avatar {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f4f4f4;
+    border: 1px solid #e5e5e5;
+    border-radius: 50%;
+    font-size: 22px;
+    flex-shrink: 0;
+}
+
+.comentario-autor {
+    font-weight: 700;
+    color: #292929;
+    font-size: 15px;
+}
+
+/* ========================================
+   COMMENT TEXT
+======================================== */
+
+.comentario-texto {
+    margin: 0;
+    line-height: 1.7;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    color: #444444;
+    font-size: 15px;
+}
+
+/* ========================================
+   COMMENT ACTIONS
+======================================== */
+
+#formComentario button,
+.comentario-acciones button {
+    align-self: flex-start;
+    padding: 9px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #c49d25;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+    #formComentario button:hover,
+    .comentario-acciones button:hover {
+        background: #a98216;
+        transform: translateY(-1px);
+    }
+
+.comentario-acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+}
+
+    .comentario-acciones .btn-eliminar {
+        background: #e74c3c;
+    }
+
+        .comentario-acciones .btn-eliminar:hover {
+            background: #c0392b;
+        }
+
+    .comentario-acciones button:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+        transform: none;
+    }
+
+/* ========================================
+   REPLIES
+======================================== */
+
+.comentario-respuestas {
+    margin: 16px 0 0 20px;
+    padding-left: 15px;
+    border-left: 2px solid #e3e3e3;
+}
+
+/* ========================================
+   REPLY FORM
+======================================== */
+
+.form-respuesta {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+    .form-respuesta textarea {
+        width: 100%;
+        min-height: 70px;
+        padding: 12px;
+        border: 1px solid #dedede;
+        border-radius: 10px;
+        background: #ffffff;
+        color: #333333;
+        font-family: inherit;
+        font-size: 14px;
+        box-sizing: border-box;
+    }
+
+        .form-respuesta textarea:focus {
+            outline: none;
+            border-color: #c49d25;
+        }
+
+/* ========================================
+   REPORT FORM
+======================================== */
+
+.form-reporte {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+    padding: 16px;
+    background: #fffaf0;
+    border: 1px solid #f0e3c5;
+    border-radius: 12px;
+}
+
+    .form-reporte select,
+    .form-reporte textarea {
+        width: 100%;
+        padding: 11px;
+        border: 1px solid #dedede;
+        border-radius: 8px;
+        background: #ffffff;
+        color: #333333;
+        font-family: inherit;
+        font-size: 14px;
+        box-sizing: border-box;
+    }
+
+    .form-reporte textarea {
+        min-height: 70px;
+        resize: vertical;
+    }
+
+    .form-reporte button {
+        align-self: flex-start;
+        padding: 9px 16px;
+        border: none;
+        border-radius: 8px;
+        background: #c49d25;
+        color: #ffffff;
+        font-weight: 700;
+        cursor: pointer;
+    }
+
+        .form-reporte button:hover {
+            background: #a98216;
+        }
+
+        .form-reporte button[type="button"] {
+            background: #777777;
+        }
+
+            .form-reporte button[type="button"]:hover {
+                background: #5f5f5f;
+            }
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 600px) {
+    .event-comments {
+        margin-top: 30px;
+        padding-top: 22px;
+    }
+
+        .event-comments h2 {
+            font-size: 22px;
+        }
+
+    .comentario {
+        padding: 15px;
+        border-radius: 12px;
+    }
+
+    .comentario-respuestas {
+        margin-left: 8px;
+        padding-left: 10px;
+    }
+
+    .comentario-login {
+        padding: 16px;
+    }
+
+    .comentario-avatar {
+        width: 36px;
+        height: 36px;
+        font-size: 20px;
+    }
+}
+
+/* ========================================
+   LOGIN PROMPT - WHITE THEME
+======================================== */
+
+.comentario-login {
+    padding: 22px;
+    background: #ffffff;
+    border: 1px solid #e8e8e8;
+    border-radius: 14px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.comentario-login p {
+    margin: 0 0 14px;
+    color: #444444;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.comentario-login-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 16px;
+    background: #c49d25;
+    color: #ffffff !important;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 14px;
+    text-decoration: none;
+    transition: background 0.2s ease,
+                transform 0.2s ease;
+}
+
+.comentario-login-link:hover {
+    background: #a98216;
+    color: #ffffff !important;
+    text-decoration: none;
+    transform: translateY(-1px);
+}
+.aviso-comentario {
+    padding: 12px 16px;
+    margin: 12px 0;
+    border-radius: 10px;
+    font-size: 0.95rem;
+}
+
+.aviso-error {
+    background-color: #fde8e8;
+    color: #b42318;
+    border: 1px solid #f5c2c2;
+}
+
+.aviso-success {
+    background-color: #e6f7ec;
+    color: #18794e;
+    border: 1px solid #b7e4c7;
+}
+
+.aviso-warning {
+    background-color: #fff4d6;
+    color: #8a6100;
+    border: 1px solid #ffe08a;
+}
+
+.btn-enviar-respuesta {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+    .btn-enviar-respuesta:hover {
+        background-color: #218838;
+    }
+
+    .btn-enviar-respuesta:active {
+        transform: scale(0.98);
+    }

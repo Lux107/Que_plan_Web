@@ -1,0 +1,292 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Eventos | Que Plan</title>
+
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/account.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container nav-content">
+
+            <div class="logo">
+                <img class="logo-img" alt="Somo's Que Plan" src="data:image/png;base64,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">
+                <div class="logo-texto">
+                    <h1>Cultura y Turismo</h1>
+                    <small>Agenda Oficial de Eventos</small>
+                </div>
+            </div>
+
+            <nav>
+                <a href="index.html">Eventos</a>
+                <a href="mapa.html">Mapa</a>
+                <a href="mission.html">Our Mission</a>
+                <a href="buscador.html">Buscador</a>
+                <a href="account.html">Mis Eventos</a>
+                <a href="addevent.html" class="btn-gold">+ Publicar Evento</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="perfil-hero">
+        <h1 id="heroTitle">Mis Eventos</h1>
+        <p id="heroDescription">
+            Inicia sesión para acceder a tu cuenta de Que Plan.
+        </p>
+    </section>
+
+    <main class="container account-container">
+
+        <!-- LOGIN -->
+        <section class="account-card" id="loginSection">
+
+            <h2>Bienvenido de nuevo</h2>
+            <p class="account-subtitle">Inicia sesión en tu cuenta.</p>
+
+            <form id="loginForm">
+
+                <label for="loginNickname">Nickname</label>
+                <input type="text"
+                       id="loginNickname"
+                       name="nickname"
+                       placeholder="Tu nickname"
+                       maxlength="20"
+                       required>
+
+                <label for="loginPassword">Contraseña</label>
+                <input type="password"
+                       id="loginPassword"
+                       name="password"
+                       placeholder="Tu contraseña"
+                       required>
+
+                <p class="account-message" id="loginMessage"></p>
+
+                <button type="submit" class="btn-primary account-button">
+                    Iniciar sesión
+                </button>
+
+            </form>
+
+            <p class="account-switch">
+                ¿No tienes una cuenta?
+                <button type="button" id="showRegister">
+                    Crear cuenta
+                </button>
+            </p>
+
+        </section>
+
+
+        <!-- REGISTER -->
+        <section class="account-card hidden" id="registerSection">
+
+            <h2>Crear cuenta</h2>
+            <p class="account-subtitle">
+                Únete a la comunidad de Que Plan.
+            </p>
+
+            <form id="registerForm">
+
+                <label for="registerNickname">Elige tu nickname</label>
+                <input type="text"
+                       id="registerNickname"
+                       name="nickname"
+                       placeholder="Ejemplo: Usuario107"
+                       minlength="3"
+                       maxlength="20"
+                       pattern="[a-zA-Z0-9_]{3,20}"
+                       required>
+
+                <small class="input-help">
+                    Entre 3 y 20 caracteres. Letras, números y guiones bajos.
+                </small>
+
+                <label for="registerPassword">Contraseña</label>
+                <input type="password"
+                       id="registerPassword"
+                       name="password"
+                       placeholder="Mínimo 8 caracteres y un número"
+                       minlength="8"
+                       required>
+
+                <p class="input-help">
+                    Tu contraseña debe tener al menos 8 caracteres y un número.
+                </p>
+
+                <label>Elige tu avatar</label>
+
+                <div class="avatar-grid" id="registerAvatarGrid">
+
+                    <button type="button" class="avatar-option selected" data-avatar="1">😀</button>
+                    <button type="button" class="avatar-option" data-avatar="2">😎</button>
+                    <button type="button" class="avatar-option" data-avatar="3">🐱</button>
+                    <button type="button" class="avatar-option" data-avatar="4">🐸</button>
+                    <button type="button" class="avatar-option" data-avatar="5">🦊</button>
+                    <button type="button" class="avatar-option" data-avatar="6">🐼</button>
+                    <button type="button" class="avatar-option" data-avatar="7">🐧</button>
+                    <button type="button" class="avatar-option" data-avatar="8">🐰</button>
+                    <button type="button" class="avatar-option" data-avatar="9">🐻</button>
+                    <button type="button" class="avatar-option" data-avatar="10">👾</button>
+
+                </div>
+
+                <input type="hidden" name="avatar" id="registerAvatar" value="1">
+
+                <p class="account-warning">
+                    ⚠️ Tu nickname y contraseña son permanentes.
+                    No existe recuperación de contraseña.
+                    Si la olvidas, perderás el acceso a tu cuenta.
+                </p>
+
+                <p class="account-message" id="registerMessage"></p>
+
+                <button type="submit" class="btn-primary account-button">
+                    Crear mi cuenta
+                </button>
+
+            </form>
+
+            <p class="account-switch">
+                ¿Ya tienes una cuenta?
+                <button type="button" id="showLogin">
+                    Iniciar sesión
+                </button>
+            </p>
+
+        </section>
+
+
+        <!-- PROFILE -->
+        <section class="account-card hidden" id="profileSection">
+
+            <div class="profile-header">
+
+                <div class="profile-avatar" id="profileAvatar">😀</div>
+
+                <div>
+                    <p class="profile-label">Tu cuenta</p>
+                    <h2 id="profileNickname">Usuario</h2>
+                    <p class="account-subtitle">Miembro de Que Plan</p>
+                </div>
+
+            </div>
+
+            <hr>
+
+            <div class="profile-actions">
+
+                <button type="button" class="btn-primary" id="showSettings">
+                    ⚙️ Configuración
+                </button>
+
+                <button type="button" class="btn-secondary" id="logoutButton">
+                    Cerrar sesión
+                </button>
+
+            </div>
+
+            <!-- SETTINGS -->
+            <div class="settings-panel hidden" id="settingsPanel">
+
+                <h3>Cambiar avatar</h3>
+                <p class="account-subtitle">
+                    Puedes cambiar tu avatar cuando quieras.
+                </p>
+
+                <div class="avatar-grid" id="settingsAvatarGrid">
+
+                    <button type="button" class="avatar-option" data-avatar="1">😀</button>
+                    <button type="button" class="avatar-option" data-avatar="2">😎</button>
+                    <button type="button" class="avatar-option" data-avatar="3">🐱</button>
+                    <button type="button" class="avatar-option" data-avatar="4">🐸</button>
+                    <button type="button" class="avatar-option" data-avatar="5">🦊</button>
+                    <button type="button" class="avatar-option" data-avatar="6">🐼</button>
+                    <button type="button" class="avatar-option" data-avatar="7">🐧</button>
+                    <button type="button" class="avatar-option" data-avatar="8">🐰</button>
+                    <button type="button" class="avatar-option" data-avatar="9">🐻</button>
+                    <button type="button" class="avatar-option" data-avatar="10">👾</button>
+
+                </div>
+
+                <button type="button" class="btn-primary" id="saveAvatarButton">
+                    Guardar avatar
+                </button>
+
+                <p class="account-message" id="settingsMessage"></p>
+
+            </div>
+
+            <!-- FAVORITE EVENTS -->
+            <div class="favorite-events-section">
+
+                <hr>
+
+                <h3>❤️ Mis eventos favoritos</h3>
+
+                <p class="account-subtitle">
+                    Eventos que te han gustado.
+                </p>
+
+                <!-- FILTERS -->
+                <div class="favoritos-filtros">
+
+                    <h4>Filtrar favoritos</h4>
+
+                    <div class="favoritos-categorias">
+                        <p><strong>Categorías</strong></p>
+                        <div id="categoriasFavoritos"></div>
+                    </div>
+
+                    <div class="favoritos-fechas">
+
+                        <div>
+                            <label for="favoritosFechaDesde">Desde:</label>
+                            <input type="date" id="favoritosFechaDesde">
+                        </div>
+
+                        <div>
+                            <label for="favoritosFechaHasta">Hasta:</label>
+                            <input type="date" id="favoritosFechaHasta">
+                        </div>
+
+                    </div>
+
+                    <button type="button" id="limpiarFiltrosFavoritos">
+                        Limpiar filtros
+                    </button>
+
+                </div>
+
+                <!-- FAVORITE EVENTS -->
+                <div id="eventosFavoritos" class="eventos-grid">
+                    <p>Cargando tus favoritos...</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>Que Plan — Agenda Cultural y Turística de Santa Cruz</p>
+    </footer>
+
+    <script src="account.js"></script>
+    <script src="likes/account_likes.js"></script>
+
+</body>
+</html>

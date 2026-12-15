@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Publicar Evento | Que Plan</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/addevent.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <h2>Que Plan · Publicar Evento</h2>
+            <a href="index.html" class="btn-gold">← Volver al inicio</a>
+        </div>
+    </header>
+
+    <main class="container form-evento-container">
+
+        <h1>Publica tu evento</h1>
+        <p>Completa el formulario para enviar tu propuesta al equipo de Que Plan.</p>
+
+        <form id="formEvento">
+
+            <label for="titulo">Nombre del evento</label>
+            <input type="text" id="titulo" name="titulo" required>
+
+            <label for="categoria">Categoría</label>
+            <select id="categoria" name="categoria" required>
+                <option value="">Selecciona una categoría</option>
+                <option value="Música">Música</option>
+                <option value="Arte">Arte</option>
+                <option value="Cultural">Cultural</option>
+                <option value="Deportes">Deportes</option>
+                <option value="Gastronomía">Gastronomía</option>
+                <option value="Negocios">Negocios</option>
+                <option value="Educación">Educación</option>
+                <option value="Tecnología">Tecnología</option>
+                <option value="Familiares">Familiares</option>
+                <option value="Fiestas">Fiestas</option>
+                <option value="Comunidad">Comunidad</option>
+                <option value="Otros">Otros</option>
+            </select>
+            <!-- General tags -->
+            <div class="tag-section">
+                <label>Etiquetas generales (máximo 3)</label>
+
+                <div id="generalTagsSelected" class="tag-selected"></div>
+
+                <input type="text"
+                       id="generalTagInput"
+                       placeholder="Escribe o busca etiquetas..."
+                       autocomplete="off">
+
+                <div id="generalTagSuggestions" class="tag-suggestions" hidden></div>
+
+                <small>Ej. Familiar, Gratis, Al aire libre</small>
+            </div>
+
+            <!-- Category tag -->
+            <div class="tag-section">
+                <label>Etiqueta de categoría (máximo 1)</label>
+
+                <div id="categoryTagSelected" class="tag-selected"></div>
+
+                <input type="text"
+                       id="categoryTagInput"
+                       placeholder="Primero selecciona una categoría..."
+                       autocomplete="off"
+                       disabled>
+
+                <div id="categoryTagSuggestions" class="tag-suggestions" hidden></div>
+
+                <small>Ej. Rock, Fútbol, Pintura</small>
+            </div>
+            <label for="descripcion">Descripción</label>
+            <textarea id="descripcion" name="descripcion" required></textarea>
+
+            <label for="fecha">Fecha</label>
+            <input type="date" id="fecha" name="fecha" required>
+
+            <label for="hora">Hora</label>
+            <input type="time" id="hora" name="hora" required>
+
+            <label for="lugar">Lugar del evento</label>
+            <input type="text" id="lugar" name="lugar" required
+                   placeholder="Nombre del lugar, dirección...">
+
+            <label>Ubicación exacta en el mapa</label>
+            <p class="map-help">Busca el lugar o toca el mapa para colocar el pin. Puedes arrastrarlo para ajustar la ubicación.</p>
+            <div class="map-search-row">
+                <input type="search" id="mapSearchInput"
+                       placeholder="Buscar dirección o lugar..."
+                       autocomplete="off">
+                <button type="button" id="mapSearchButton" class="map-control-button">Buscar</button>
+            </div>
+            <div id="eventLocationMap" aria-label="Mapa para seleccionar la ubicación del evento"></div>
+            <div class="map-actions">
+                <button type="button" id="useMyLocation" class="map-control-button">📍 Usar mi ubicación</button>
+                <span id="mapLocationStatus" role="status">Selecciona una ubicación en el mapa.</span>
+            </div>
+            <div class="coordinates-row">
+                <div>
+                    <label for="latitud">Latitud</label>
+                    <input type="text" id="latitud" name="latitud" readonly required>
+                </div>
+                <div>
+                    <label for="longitud">Longitud</label>
+                    <input type="text" id="longitud" name="longitud" readonly required>
+                </div>
+            </div>
+
+            <label for="imagen_evento">Imagen del evento (opcional)</label>
+            <input type="file" id="imagen_evento" name="imagen_evento"
+                   accept="image/jpeg,image/png,image/webp">
+            <small>Sube una imagen JPG, PNG o WebP. Máximo 5 MB.</small>
+            <div id="imagePreviewContainer" hidden>
+                <img id="imagePreview" alt="Vista previa de la imagen del evento">
+                <button type="button" id="removeImageButton" class="remove-image-button">Quitar imagen</button>
+            </div>
+
+            <label for="tipoEntrada">Precio de entrada</label>
+
+            <select id="tipoEntrada" required>
+                <option value="gratis">Gratis</option>
+                <option value="pagado">Pagado</option>
+            </select>
+
+            <div id="contenedorPrecio" hidden>
+                <label for="precioEntrada">Precio (Bs.)</label>
+                <input type="text"
+                       id="precioEntrada"
+                       min="0"
+                       step="0.01"
+                       placeholder="Ej. 30 o Según consumo">
+            </div>
+
+            <button type="submit" class="btn-gold">
+                Enviar propuesta
+            </button>
+
+        </form>
+
+    </main>
+
+    <!-- Success popup -->
+    <div id="popupExito" class="popup-overlay">
+        <div class="popup-content">
+
+            <h2>¡Propuesta enviada!</h2>
+
+            <p>
+                ¡Gracias por compartir tu evento con Que Plan!
+                Nuestro equipo revisará tu propuesta y verificará
+                la información antes de publicarla.
+            </p>
+
+            <p>
+                ❤️ ¡Gracias por ayudar a impulsar la cultura y
+                las actividades de Santa Cruz!
+            </p>
+
+            <button id="cerrarPopup" class="btn-gold">
+                Entendido
+            </button>
+
+        </div>
+    </div>
+
+
+    <!-- JavaScript must load after the HTML -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="addevent.js"></script>
+
+</body>
+</html>
